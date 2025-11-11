@@ -5,6 +5,7 @@
 I'm a **Software Engineer** passionate about creating modern, scalable, and user-focused web applications.  
 I specialize in **Full-Stack development**, **AI & API integrations**, and **process automation** — turning complex ideas into reliable, elegant digital products.
 
+Don´t forget to check out my portfolio: https://ostap-prokhorov.netlify.app/
 ---
 
 ### 🚀 About Me
